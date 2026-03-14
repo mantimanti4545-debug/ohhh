@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Modern Tasarım Öğrenme Rehberi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:Poppins;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+margin:0;
+color:white;
+}
+
+header{
+text-align:center;
+padding:40px;
+font-size:35px;
+font-weight:700;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+border-radius:15px;
+padding:25px;
+margin:20px 0;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+h2{
+color:#00e5ff;
+}
+
+.example{
+background:#111;
+padding:15px;
+border-radius:8px;
+margin-top:10px;
+font-family:monospace;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#00e5ff;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+margin-top:20px;
+}
+
+button:hover{
+background:#00bcd4;
+transform:scale(1.05);
+}
+
+#extra{
+display:none;
+}
+
+footer{
+text-align:center;
+padding:30px;
+opacity:0.7;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Modern Tasarım Rehberi
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Modern Tasarım Nedir?</h2>
+
+<p>
+Modern tasarım, sade, temiz ve kullanıcı odaklı bir tasarım yaklaşımıdır. 
+Web sitelerinde gereksiz detaylardan kaçınılarak kullanıcıya en önemli 
+bilgiler hızlı ve anlaşılır şekilde sunulur.
+</p>
+
+<p>
+Günümüzde modern tasarım; mobil uyumluluk, hızlı yüklenme, okunabilir tipografi
+ve iyi kullanıcı deneyimi üzerine kuruludur.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>1. Minimalizm</h2>
+
+<p>
+Modern tasarımın en önemli özelliklerinden biri minimalizmdir.
+Yani tasarımda gereksiz öğeleri kaldırıp sadece gerekli olanları bırakmaktır.
+</p>
+
+<p>
+Bu sayede kullanıcı dikkatini kaybetmez ve aradığı bilgiyi hızlı bulur.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>2. Beyaz Alan Kullanımı</h2>
+
+<p>
+Beyaz alan (whitespace), tasarımda boşluk bırakma tekniğidir.
+Bu boşluklar tasarımın daha profesyonel görünmesini sağlar.
+</p>
+
+<p>
+Örnek:
+</p>
+
+<div class="example">
+Başlık
+
+     boşluk
+
+Metin
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>3. Tipografi (Yazı Tasarımı)</h2>
+
+<p>
+Modern tasarımda yazı tipi çok önemlidir.
+En çok kullanılan fontlar:
+</p>
+
+<ul>
+<li>Poppins</li>
+<li>Roboto</li>
+<li>Open Sans</li>
+<li>Inter</li>
+</ul>
+
+<p>
+Yazı boyutları hiyerarşik olmalıdır:
+</p>
+
+<div class="example">
+Başlık → büyük  
+Alt başlık → orta  
+Metin → normal
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>4. Renk Kullanımı</h2>
+
+<p>
+Modern tasarım genellikle az renk kullanır.
+Genelde 3 ana renk kullanılır:
+</p>
+
+<ul>
+<li>Ana renk</li>
+<li>Vurgu rengi</li>
+<li>Arka plan rengi</li>
+</ul>
+
+<p>
+Örnek renk paleti:
+</p>
+
+<div class="example">
+#0f2027
+#00e5ff
+#ffffff
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>5. Animasyon ve Hover Efektleri</h2>
+
+<p>
+Modern web sitelerinde küçük animasyonlar kullanıcı deneyimini artırır.
+Örneğin:
+</p>
+
+<ul>
+<li>Buton üzerine gelince büyümesi</li>
+<li>Kartların hover efekti</li>
+<li>Sayfa kaydırma animasyonları</li>
+</ul>
+
+<button onclick="showMore()">Daha Fazla Öğren</button>
+
+<div id="extra">
+
+<p>
+Hover efektleri CSS ile yapılabilir:
+</p>
+
+<div class="example">
+button:hover{
+ transform:scale(1.1);
+}
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>6. Responsive Tasarım</h2>
+
+<p>
+Responsive tasarım, sitenin telefon, tablet ve bilgisayarda düzgün görünmesini sağlar.
+</p>
+
+<p>
+Bunun için kullanılan en önemli meta etiketi:
+</p>
+
+<div class="example">
+&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>Sonuç</h2>
+
+<p>
+Modern tasarımın temel amacı:
+</p>
+
+<ul>
+<li>Temiz görünüm</li>
+<li>Hızlı kullanım</li>
+<li>Kullanıcı dostu arayüz</li>
+<li>Mobil uyumluluk</li>
+</ul>
+
+<p>
+Bu prensipleri kullanarak profesyonel web siteleri oluşturabilirsiniz.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+Modern Web Tasarım Eğitimi
+</footer>
+
+<script>
+
+function showMore(){
+
+let extra=document.getElementById("extra")
+
+if(extra.style.display=="block"){
+extra.style.display="none"
+}else{
+extra.style.display="block"
+}
+
+}
+
+</script>
+
+</body>
+</html>
